@@ -1,0 +1,66 @@
+# ======================
+# Environment variables
+# ======================
+.env
+.env.local
+.env.*
+
+# ======================
+# Database files (DO NOT PUSH DATA)
+# ======================
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# ======================
+# Python virtual environment (VERY IMPORTANT)
+# ======================
+venv/
+venv312/
+.venv/
+
+# ======================
+# Python cache files
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======================
+# ML / Model files (optional – add if large)
+# ======================
+*.h5
+*.pkl
+*.joblib
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Node / PHP vendor (if used)
+# ======================
+node_modules/
+vendor/
+
+# ======================
+# Config files with credentials
+# ======================
+config.php
+db.php
+database.php
+
+# ======================
+# OS generated files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# VS Code settings (optional)
+# ======================
+.vscode/
